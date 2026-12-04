@@ -10,3 +10,9 @@ venv/
 
 # codegraph knowledge graph index
 .codegraph/
+
+# Generated interface stubs — local cache only
+**/*.pyi
+**/*.d.ts
+**/*.dart.api
+**/*.texif

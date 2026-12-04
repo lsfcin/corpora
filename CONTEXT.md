@@ -49,7 +49,9 @@ Webcam → Input → [DepthEstimator | PoseEstimator | Segmenter] → Geometry �
 | [`metric_depth/`](metric_depth/CONTEXT.md) | — |
 | [`src/`](src/CONTEXT.md) | — |
 
-| File | Interface | Description |
-|------|-----------|-------------|
-| [`main.py`](main.py) | [`main.pyi`](main.pyi) | Main pipeline: orchestrates depth estimation, segmentation, HPE, geometry, and input modules |
+| File | Description |
+|------|-------------|
+| `ISSUES.md` | What is currently untrue that we know about in this repo: hand-written issues first, every measured number inside its own generated block. |
+| `main.py` | Main pipeline: orchestrates depth estimation, segmentation, HPE, geometry, and input modules |
+| `requirements.txt` | ← add first-line comment |
 <!-- routing:end -->
